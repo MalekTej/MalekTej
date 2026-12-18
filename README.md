@@ -1,16 +1,17 @@
-## Hi there 👋
+# Bonjour, moi c’est Malek 👋
 
-<!--
-**MalekTej/MalekTej** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Développement logiciel et intelligence artificielle générative.
 
-Here are some ideas to get you started:
+## Centres d’intérêt
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Développement backend avec Java et Python
+- Applications web avec Flask
+- Modèles de langage et recherche augmentée (RAG)
+
+## Technologies
+
+`Java` · `Python` · `Flask` · `Git` · `Ollama` · `ChromaDB`
+
+## Projets
+
+Retrouvez mes dépôts publics dans l’onglet **Repositories** de ce profil.
